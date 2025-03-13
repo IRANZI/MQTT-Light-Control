@@ -1,3 +1,4 @@
+import utils.session
 import paho.mqtt.client as mqtt
 
 print("🚀 MQTT Light Simulation Started... Waiting for messages...")
